@@ -1,0 +1,14 @@
+# Copy to .dev.vars and fill in. Wrangler reads .dev.vars for local development only;
+# in production set the secrets with `npx wrangler secret put <NAME>`.
+# Use long random values, for example 32 random bytes in base64url.
+
+# How the admin panel is protected: "key" (ADMIN_KEY) or "access" (Cloudflare Access).
+AUTH_MODE=key
+# Key typed on the login page when AUTH_MODE=key. Changing it ends all sessions.
+ADMIN_KEY=
+# HMAC secret for the daily visitor hash and for login throttling.
+VISITOR_SECRET=
+# HMAC secret for link passwords. Changing it invalidates existing link passwords.
+LINK_SECRET=
+# Encrypts the Wasmer API token stored in the database (AES-GCM).
+ENCRYPTION_KEY=
